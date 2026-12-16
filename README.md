@@ -1,5 +1,9 @@
 # Polar Night SOL Hourly Sprint — entry
 
+[![make.fun · u-gentle-badger-68-polar-night-sol-c2a96242](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242.svg)](https://make.fun/bounty/u-gentle-badger-68-polar-night-sol-c2a96242?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-polar-night-sol-c2a96242)
+[![rank](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242/Richat1801/u-gentle-badger-68-polar-night-sol-c2a96242-entry/rank.svg)](https://make.fun/bounty/u-gentle-badger-68-polar-night-sol-c2a96242/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-polar-night-sol-c2a96242)
+[![reward](https://make.fun/badge/u-gentle-badger-68-polar-night-sol-c2a96242/Richat1801/u-gentle-badger-68-polar-night-sol-c2a96242-entry/reward.svg)](https://make.fun/bounty/u-gentle-badger-68-polar-night-sol-c2a96242?utm_source=github&utm_medium=readme&utm_campaign=u-gentle-badger-68-polar-night-sol-c2a96242)
+
 Trading bot for the make.fun bounty
 [u-gentle-badger-68-polar-night-sol-c2a96242](https://make.fun/c/u-gentle-badger-68-polar-night-sol-c2a96242)
 ("Polar Night SOL Hourly Sprint", $2 across the top 5, free entry).
